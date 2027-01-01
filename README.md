@@ -1,5 +1,20 @@
 # Predictive Analysis using Logistic Regression
 
+## Citation
+
+Please cite this work if you use it.
+
+```bibtex
+@misc{ahmadi2024predictiveanalysisusinglogisticregression,
+  author = {Hossein Ahmadi},
+  title = {Predictive Analysis using Logistic Regression},
+  year = {2024},
+  url = {https://github.com/ahmadi-hossein/Predictive-Analysis-using-Logistic-Regression}
+}
+```
+
+This project is released under the MIT License. See the LICENSE file in this repository.
+
 This notebook studies one small clinical dataset and asks a narrow question. Can routine clinical features separate patients who died during follow up from patients who survived. It is a learning project, not a clinical tool, and nothing in it should be used for patient care.
 
 ## Data
@@ -41,3 +56,13 @@ There is no external validation cohort, no calibration check, and no confidence 
 ## Why the other models did not win, and what was not compared
 
 Within the runs recorded here, the multi layer perceptron and the other compared classifiers scored lower on accuracy and F1 than logistic regression, and several had much weaker recall. That is the evidence in the notebook, and it is modest evidence. Tree ensembles and gradient boosting were part of the comparison loop but no separate final table for each of them is kept in the notebook text, so I will not claim a precise ranking for them. Logistic regression was kept because it scored best in these runs and because its coefficients can be read and questioned by a clinician. What was not compared: calibrated probabilities, decision thresholds chosen for recall, repeated cross validation, and any model trained on an independent hospital cohort. Those checks would matter more than another classifier on the same split.
+
+## Sources
+
+Data: the heart failure clinical table described above, with 299 patients and 13 clinical features. No external data source is named in this repository, so none is claimed here.
+
+Methods and tools named in the notebook: logistic regression, SMOTE for class imbalance, StandardScaler, pipelines and GridSearchCV for hyperparameter search.
+
+## Licence
+
+MIT License, copyright 2024 Hossein Ahmadi. See the LICENSE file for the full text.
